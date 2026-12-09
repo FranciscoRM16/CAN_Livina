@@ -1,0 +1,8 @@
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos locais / segredos na raiz
+.env
+*.local

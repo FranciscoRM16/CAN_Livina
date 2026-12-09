@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../POLI/IC_Lane_Keeping_fapesp/Projeto_pesquisa_LK"
+		},
+		{
+			"name": "CAN_logger",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
